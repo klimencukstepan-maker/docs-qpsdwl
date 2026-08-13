@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://insights-j8ckuz.biggamingwin.online/sitemap.xml
